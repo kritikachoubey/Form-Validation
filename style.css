@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #d2691e;
+}
+    
+#form {
+    width: 400px;
+    padding: 20px;
+    /* text-transform: uppercase; */
+    background-color: #fff;
+}
+
+.title {
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #d2691e;
+    text-align: center;
+}
+
+.input-group {
+    margin: 20px 0;
+    position: relative;
+}
+
+.input-group label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-group input {
+   display: block;
+   width: 100%;
+   padding: 10px;
+   border: 2px solid #ccc;
+   outline: none;
+}
+
+.input-group input:focus {
+   border-color: #999;
+   box-shadow: 0 0 4px rgba(153, 153, 153, 0.5);
+}
+
+.success input {
+  border: 3px solid green;  
+}
+
+.error input {
+    border: 3px solid red;
+}
+
+.input-group i {
+    position: absolute;
+    right: 10px;
+    top: 35px;
+    visibility: hidden;
+}
+
+/* Style for success & error icons */
+
+.success i.fa-circle-check {
+    visibility: visible;
+    color: green;
+}
+
+.error i.fa-circle-exclamation {
+    visibility: visible;
+    color: red;
+}
+
+.input-group p {
+    font-size: 15px;
+    color: #ff0000;
+    visibility: hidden;
+}
+
+.error p {
+    visibility: visible;
+}
+
+ /* Style for submit button */
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    background-color: #d2691e;
+    color: #fff;
+    border: none;
+}
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 10px;
+  }
+
+  #form {
+    width: 90%;           
+    max-width: 350px;     
+    margin: 0 auto;       
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .input-group {
+    margin: 12px 0;
+  }
+
+  .input-group label {
+    font-size: 14px;
+  }
+
+  .input-group input {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 8px;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  .input-group p {
+    font-size: 12px;
+  }
+}
+
+
+
+
+
